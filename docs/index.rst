@@ -19,27 +19,8 @@ To copy text to the clipboard, pass a string to ``pyperclip.copy()``. To paste t
     >>> pyperclip.paste()
     'Hello, world!'
 
-Pyperclip also has a `pyperclip.waitForPaste()` function, which blocks and doesn't return until a non-empty text string is on the clipboard. It then returns this string. The `pyperclip.waitForNewPaste()` blocks until the text on the clipboard has changed:
-
-.. code:: python
-
-    >>> import pyperclip
-    >>> pyperclip.waitForPaste()  # Doesn't return until non-empty text is on the clipboard.
-    'Hello, world!'
-
-    >>> pyperclip.copy('original text')
-    >>> pyperclip.waitForNewPaste()  # Doesn't return until the clipboard has something other than "original text".
-    'Hello, world!'
-
-These functions also have a `timeout` argument to specify a number of seconds to check. If the timeout elapses without returning, the functions raise a `PyperclipTimeoutException` exception:
-
-    >>> import pyperclip
-    >>> pyperclip.waitForNewPaste(5)
-    Traceback (most recent call last):
-      File "<stdin>", line 1, in <module>
-      File "c:\github\pyperclip\src\pyperclip\__init__.py", line 689, in waitForNewPaste
-        raise PyperclipTimeoutException('waitForNewPaste() timed out after ' + str(timeout) + ' seconds.')
-    pyperclip.PyperclipTimeoutException: waitForNewPaste() timed out after 5 seconds.
+Pyperclip 1.9.0 removed ``waitForPaste()`` and ``waitForNewPaste()``.
+To read the current clipboard text, use ``pyperclip.paste()``.
 
 
 Not Implemented Error
