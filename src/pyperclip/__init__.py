@@ -516,7 +516,11 @@ def determine_clipboard():
 
     if platform.system() == 'Linux' and os.path.isfile('/proc/version'):
         with open('/proc/version', 'r') as f:
-            if "microsoft" in f.read().lower():
+            if (
+                "microsoft" in f.read().lower()
+                and _executable_exists("clip.exe")
+                and _executable_exists("powershell.exe")
+            ):
                 return init_wsl_clipboard()
 
     # Setup for the MAC OS X platform:
