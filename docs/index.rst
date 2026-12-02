@@ -52,6 +52,9 @@ In order to work equally well on Windows, Mac, and Linux, Pyperclip uses various
 - ``sudo apt-get install xsel`` to install the ``xsel`` utility (for X11).
 - ``sudo apt-get install xclip`` to install the ``xclip`` utility (for X11).
 - ``sudo apt-get install wl-clipboard`` to install the ``wl-clipboard`` utility (for Wayland).
+- ``sudo zypper install xsel`` to install the ``xsel`` utility on openSUSE (for X11).
+- ``sudo zypper install xclip`` to install the ``xclip`` utility on openSUSE (for X11).
+- ``sudo zypper install wl-clipboard`` to install the ``wl-clipboard`` utility on openSUSE (for Wayland).
 - ``pip install gtk`` to install the gtk Python module.
 - ``pip install PyQt5`` to install the PyQt5 Python module.
 
