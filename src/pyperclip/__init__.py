@@ -21,6 +21,10 @@ For example, in Debian:
     sudo apt-get install xclip
     sudo apt-get install xsel
     sudo apt-get install wl-clipboard
+In openSUSE:
+    sudo zypper install xclip
+    sudo zypper install xsel
+    sudo zypper install wl-clipboard
 
 Otherwise on Linux, you will need the qtpy or PyQt5 modules installed.
 
