@@ -18,6 +18,13 @@ To copy text to the clipboard, pass a string to ``pyperclip.copy()``. To paste t
     >>> pyperclip.copy('Hello, world!')
     >>> pyperclip.paste()
     'Hello, world!'
+    >>> pyperclip.clear()
+
+Calling ``pyperclip.clear()`` is equivalent to ``pyperclip.copy('')``. It replaces
+the current clipboard contents, even if another application has changed them
+since your last copy. It does not remove entries from clipboard history.
+Backends that cannot copy empty text, such as Cygwin's /dev/clipboard, have
+the same limitation here.
 
 Pyperclip also has a `pyperclip.waitForPaste()` function, which blocks and doesn't return until a non-empty text string is on the clipboard. It then returns this string. The `pyperclip.waitForNewPaste()` blocks until the text on the clipboard has changed:
 

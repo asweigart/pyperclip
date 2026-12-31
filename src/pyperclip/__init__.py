@@ -644,6 +644,11 @@ def lazy_load_stub_paste():
     return paste()
 
 
+def clear():
+    """Replace the current clipboard text with an empty string using copy()."""
+    copy('')
+
+
 def is_available():
     return copy != lazy_load_stub_copy and paste != lazy_load_stub_paste
 
@@ -655,6 +660,6 @@ copy, paste = lazy_load_stub_copy, lazy_load_stub_paste
 
 
 
-__all__ = ['copy', 'paste', 'set_clipboard', 'determine_clipboard']
+__all__ = ['copy', 'paste', 'clear', 'set_clipboard', 'determine_clipboard']
 
 
